@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Personal Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <nav id="navbar">
+      <div class="logo">Varun B</div>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#resume">Resume</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <button id="nav-toggle" aria-label="Open navigation menu">&#9776;</button>
+    </nav>
+  </header>
+  <main>
+    <section id="home" class="section hero">
+      <div class="banner-slider" aria-label="Portfolio Highlights">
+        <div class="slides">
+          <div class="slide active">
+            <img src="https://images.unsplash.com/photo-1465101046530-73398c7f28ca?auto=format&fit=crop&w=900&q=80" alt="AI & ML Passion">
+            <div class="caption">Driven by AI, ML, & Smart Tech</div>
+          </div>
+          <div class="slide">
+            <img src="https://images.unsplash.com/photo-1487014679447-9f8336841d58?auto=format&fit=crop&w=900&q=80" alt="Building digital solutions">
+            <div class="caption">Building Robust Digital Solutions</div>
+          </div>
+        </div>
+        <button class="slider-btn prev" aria-label="Previous slide">&#10094;</button>
+        <button class="slider-btn next" aria-label="Next slide">&#10095;</button>
+        <div class="slider-dots" role="tablist" aria-label="Banner Slider Navigation">
+          <button class="dot active" aria-label="Go to slide 1"></button>
+          <button class="dot" aria-label="Go to slide 2"></button>
+        </div>
+      </div>
+      <img src="Varun b.jpg" alt="Varun B Profile Photo" class="profile-img">
+      <h1>Varun B</h1>
+      <p>Software Engineer | 2025 Graduate | Passionate about building elegant solutions<br>
+      Welcome! I engineer robust, impactful digital experiences using Java, React, and modern web technologies.</p>
+    </section>
+    <section id="about" class="section about">
+      <h2>About Me</h2>
+      <p>Hi, I’m Varun B—a driven Software Engineer from Mangalore, Karnataka, with a B.E in Artificial Intelligence and Machine Learning (CGPA: 7.67) from Srinivas Institute of Technology. I specialize in full-stack development, blending strong frontend skills in React.js, HTML, CSS, and JavaScript (ES6+) with solid backend experience using Java, JDBC, Hibernate, and SQL. My approach is rooted in clean coding and agile practices, constantly learning through real projects, internships, and active collaboration. I thrive on problem-solving, have contributed to high-impact web applications, and bring energy and curiosity to every challenge I tackle.</p>
+    </section>
+    <section id="skills" class="section skills">
+      <h2>Skills & Technologies</h2>
+      <div class="skills-icons">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java" title="Java">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript" title="JavaScript">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React.js" title="React.js">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-plain.svg" alt="HTML5" title="HTML5">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-plain.svg" alt="CSS3" title="CSS3">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-plain.svg" alt="MySQL" title="MySQL">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/eclipse/eclipse-original.svg" alt="Eclipse" title="Eclipse">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" title="Git">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="VS Code" title="VS Code">
+      </div>
+      <ul>
+        <li><strong>Programming:</strong> Java (Core & Advanced), JavaScript (ES6+), DOM Manipulation</li>
+        <li><strong>Frontend:</strong> React.js, HTML, CSS, Responsive Web Design</li>
+        <li><strong>Backend:</strong> JDBC, Hibernate, SQL</li>
+        <li><strong>Tools:</strong> Visual Studio Code, Eclipse, SQL Workbench</li>
+        <li><strong>Practices:</strong> Data Structures & Algorithms, Agile Methodology, Debugging, Unit Testing</li>
+      </ul>
+    </section>
+    <section id="projects" class="section projects">
+      <h2>Projects</h2>
+      <div class="project-list">
+        <article class="project">
+          <a href="project-store-management.html" class="project-link">
+            <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=500&q=80" alt="Store Management System" class="project-img">
+            <h3>Store Management System</h3>
+            <p>A comprehensive Java-based application supporting CRUD operations with JDBC and SQL integration, streamlining inventory and store management for small businesses.</p>
+          </a>
+        </article>
+        <article class="project">
+          <a href="project-ecommerce.html" class="project-link">
+            <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?auto=format&fit=crop&w=500&q=80" alt="E-commerce Website" class="project-img">
+            <h3>E-commerce Website</h3>
+            <p>A responsive, full-featured shopping platform built with React.js, JavaScript, and MySQL. Included dynamic product displays, user authentication, and efficient database-driven operations.</p>
+          </a>
+        </article>
+        <article class="project">
+          <a href="project-food-delivery.html" class="project-link">
+            <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=500&q=80" alt="Online Food Delivery Platform" class="project-img">
+            <h3>Online Food Delivery Platform (Hackathon)</h3>
+            <p>Contributed as frontend/UI developer in a 24-hour college hackathon, building intuitive order flows and engaging user interfaces under tight deadlines.</p>
+          </a>
+        </article>
+      </div>
+    </section>
+    <section id="hackathon" class="section hackathon">
+      <h2>Hackathon Experience</h2>
+      <p>Participated in a college-level hackathon as part of a four-member team, where I contributed to the frontend of a website designed for online food delivery. The competition lasted 24 hours and included periodic evaluation by IT industry professionals who monitored our team's progress and ultimately judged the results. This experience significantly strengthened my skills in rapid prototyping, teamwork, and real-world problem solving under pressure.</p>
+    </section>
+    <section id="resume" class="section resume">
+      <h2>Resume / CV</h2>
+      <a href="VarunB_CV.pdf" class="download-cv-btn" download>⬇ Download CV (PDF)</a>
+      <ul>
+        <li><strong>Name:</strong> Varun B</li>
+        <li><strong>Role:</strong> Software Engineer and 2025 Graduate</li>
+        <li><strong>Education:</strong> B.E in Artificial Intelligence & Machine Learning, Srinivas Institute of Technology, Mangalore (CGPA: 7.67)</li>
+        <li><strong>Location:</strong> Mangalore, Karnataka</li>
+        <li><strong>Professional Experience:</strong> Full Stack Development Intern at Samagra Technology (Feb 2025 – May 2025): Developed an online shopping application using React.js, Java, and SQL; Completed Java Full Stack course at Rest Coder Academy.</li>
+        <li><strong>Technical Skills:</strong> Java (Core & Advanced), JavaScript (ES6+), React.js, HTML, CSS, Responsive Web Design, JDBC, Hibernate, SQL, Visual Studio Code, Eclipse, SQL Workbench, Data Structures & Algorithms, Agile Methodology, Debugging, Unit Testing.</li>
+        <li><strong>Projects:</strong> Store Management System (Java, JDBC, SQL); E-commerce Website (React.js, MySQL); Online Food Delivery Platform (hackathon)</li>
+        <li><strong>Certifications:</strong> Web Programming (Ethnotech), Java Full Stack Development (Codegnan), Introduction to SQL (Simplilearn)</li>
+        <li><strong>Additional:</strong> Participated in college hackathon; Built UI for food delivery platform; Passionate about continuous learning.</li>
+      </ul>
+    </section>
+    <!-- Contact section removed from index.html as per user request -->
+  </main>
+  <div id="footer"></div>
+  <script src="script.js"></script>
+</body>
+</html>
